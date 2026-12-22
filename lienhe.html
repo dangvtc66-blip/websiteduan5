@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Liên hệ - Wedding Studio</title>
+    <link href="Styles/lienhe.css" type = "text/css" rel="stylesheet">
+</head>
+<body>
+	 <div class="header">
+        <h1>WEDDING STUDIO</h1>
+        <p>LIÊN HỆ VÀ ĐĂNG KÝ TƯ VẤN</p>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">Trang chủ</a>
+        <a href="gioithieu.html">Giới thiệu</a>
+        <a href="album.html">Album ảnh</a>
+        <a href="dichvu.html">Dịch vụ</a>
+        <a href="lienhe.html">Liên hệ</a>
+    </div>
+
+    <div class="content">
+
+        <h2>ĐĂNG KÝ CHỤP ẢNH CƯỚI</h2>
+
+        <p>
+            Vui lòng điền đầy đủ thông tin bên dưới.
+            Chúng tôi sẽ liên hệ tư vấn cho bạn.
+        </p>
+
+        <div class="form-box">
+
+            <h2>PHIẾU ĐĂNG KÝ</h2>
+
+            <form action="#" method="post">
+
+                <label>Họ và tên:</label>
+                <input type="text" name="hoten"
+                       placeholder="Nhập họ và tên" required>
+
+                <label>Email:</label>
+                <input type="email" name="email"
+                       placeholder="Nhập email" required>
+
+                <label>Số điện thoại:</label>
+                <input type="tel" name="sdt"
+                       placeholder="Nhập số điện thoại">
+
+               <label>Chọn gói dịch vụ:</label>
+
+<select name="goidichvu">
+    <option>Gói cơ bản - 3.000.000đ</option>
+    <option>Gói tiêu chuẩn - 5.000.000đ</option>
+    <option>Gói cao cấp - 8.000.000đ</option>
+</select>
+
+                <label>Chọn địa điểm chụp:</label>
+                <select name="diadiem" size="3" multiple>
+                    <option>Studio</option>
+                    <option>Đà Lạt</option>
+                    <option>Vũng Tàu</option>
+                    <option>TP. Hồ Chí Minh</option>
+                </select>
+
+                <label>Giới tính:</label>
+
+                <div class="choose">
+                    <label>
+                        <input type="radio" name="gioitinh" value="Nam">
+                        Nam
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gioitinh" value="Nu">
+                        Nữ
+                    </label>
+                </div>
+
+                <label>Hình thức liên hệ:</label>
+
+                <div class="choose">
+                    <label>
+                        <input type="checkbox" name="lienhe" value="Dien thoai">
+                        Điện thoại
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="lienhe" value="Email">
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="lienhe" value="Zalo">
+                        Zalo
+                    </label>
+                </div>
+
+                <label>Ngày dự kiến chụp:</label>
+                <input type="date" name="ngaychup">
+
+                <label>Ghi chú thêm:</label>
+                <textarea name="ghichu" rows="5"
+                          placeholder="Nhập yêu cầu của bạn..."></textarea>
+
+                <input type="submit" value="ĐĂNG KÝ">
+                <input type="reset" value="NHẬP LẠI">
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>WEDDING STUDIO</p>
+        <p>Địa chỉ: Vũng Tàu</p>
+        <p>Hotline: 0900 123 456</p>
+        <p>Email: weddingstudio@gmail.com</p>
+        <p>2026 Wedding Studio</p>
+    </div>
+
+</body>
+</html>
